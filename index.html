@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ariel Muhuri | Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-white font-sans">
+
+<!-- Header -->
+<header class="fixed top-0 left-0 w-full bg-black bg-opacity-90 z-50">
+    <nav class="container mx-auto flex items-center justify-between py-4 px-6">
+        <div class="text-2xl font-bold">Ariel Muhuri</div>
+        <ul class="flex space-x-6">
+            <li><a href="#hero" class="hover:text-gray-400">home</a></li>
+            <li><a href="#about" class="hover:text-gray-400">about</a></li>
+            <li><a href="#skills" class="hover:text-gray-400">skills</a></li>
+            <li><a href="#projects" class="hover:text-gray-400">projects</a></li>
+            <li><a href="#contact" class="hover:text-gray-400">contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="hero" class="flex flex-col justify-center items-center h--screen px-6 pt-25 text-center">
+    <h2 class="text-5xl md:text-7xl font-bold mb-4">Hi, I'm Ariel Muhuri</h2>
+    <h3 class="text-xl md:text-2xl text-gray-400 mb-8">A passionate software developer</h3>
+
+    <p class="text-gray-400 max-w-xl mb+6">
+        I  am a software developer with a strong passion for creating innovative solutions. With experience in various programming languages and frameworks like html and css and currently preparing myself to learn about javascript, I enjoy tackling complex problems and delivering high-quality results. My goal is to continuously learn and grow as a developer while contributing to impactful projects.
+    </p>
+
+    <div class="flex space-x-4">
+        <a href="#skills">
+            <button class="px-5 py-3 border border-gray-500 rounded hover:bg-gray-800">
+                View Skills
+            </button>
+        </a>
+        <a href="#contact">
+            <button class="px-5 py-3 border border-gray-500 rounded hover:bg-gray-800">
+                Contact Me
+            </button>
+        </a>
+    </div>
+</section>
+
+
+<!-- About Section -->
+<section id="about" class="container mx-auto py-16 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-4">About Me</h2>
+        <p class="text-gray-400 mb-8">I am a software developer with a strong passion for creating innovative solutions 
+            and a desire to continuously learn and grow in the field. I have experience in various programming languages and frameworks, including HTML and CSS, and I am currently preparing myself to learn JavaScript. I enjoy tackling complex problems and delivering high-quality results, and I am always eager to contribute to impactful projects.
+        </p>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="container mx-auto py-16 px-6">
+    <h3 class="text-3xl font-bold mb-4">My Skills</h3>
+    
+    <div class="max-w-3xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-4">
+        <div class="p-3 border border-gray-650 rounded text-center hover:border-gray-550">HTML.5</div>
+        <div class="p-3 border border-gray-650 rounded text-center hover:border-gray-550">CSS.3</div>
+        <div class="p-3 border border-gray-650 rounded text-center hover:border-gray-550">Tailwind CSS</div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="container mx-auto py-16 px-6">
+    <h3 class="text-3xl font-bold mb-10 text-center">My Projects</h3>
+
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div class="p-4 border border-gray-700 rounded hover:border-gray-500">
+            <h4 class="text-xl font-bold mb-2">Project One</h4>
+            <p class="text-gray-400">A simple web design using HTML and CSS.</p>
+        </div>
+
+        <div class="p-4 border border-gray-700 rounded hover:border-gray-500">
+            <h4 class="text-xl font-bold mb-2">Project Two</h4>
+            <p class="text-gray-400">A responsive website built with Tailwind CSS.</p>
+        </div>
+
+        <div class="p-4 border border-gray-700 rounded hover:border-gray-500">
+            <h4 class="text-xl font-bold mb-2">Project Three</h4>
+            <p class="text-gray-400">A modern web application using React and Node.js.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="px-6 py-25">
+    <h3 class="text-3xl font-bold mb-4 text-center">Contact Me</h3>
+
+    <div class="max-w-3xl mx-auto md:grid-cols-2 gap-7">
+
+        <div class="space-y-4">
+            <a href="mailto:muhuriariel416@gmail.com" class="block text-gray-400 hover:text-gray-200">Email</a>
+            <a href="https://www.linkedin.com/in/ariel-muhuri-416/" target="_blank" class="block text-gray-400 hover:text-gray-200">LinkedIn</a>
+            <a href="https://github.com/arielmuhuri-arch" target="_blank" class="block text-gray-400 hover:text-gray-200">GitHub</a>
+        </div>
+
+        <form class="space-y-4">
+            <input placeholder="Name" class="w-full p-3 bg-gray-900 rounded"/>
+            <input type="email" placeholder="Email" class="w-full p-3 bg-gray-900 rounded"/>
+            <textarea placeholder="Message" class="w-full p-3 bg-gray-900 rounded"></textarea>
+            <button class"w-full py-2 bg-gray-700 rounded hover:bg-gray-500">Send Message</button>
+        </form>
+    </div>
+</section>
+
+</body>
+</html>
